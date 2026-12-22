@@ -1,0 +1,14 @@
+{
+ "corpus": "br/roraima/acts",
+ "path": "brazil/roraima/acts",
+ "publisher": "Assembleia Legislativa do Estado de Roraima",
+ "name": "Roraima",
+ "code": "BR-RR",
+ "language": "pt",
+ "acts": 118,
+ "history": "current-only",
+ "checked_on": "2026-12-13",
+ "source": "https://al.rr.leg.br/",
+ "coverage": "118 acts (leis complementares 1992-2001, leis ordinárias 1991-1993, leis delegadas 2003), one version each: the text as enacted, later changes not applied; partial collection",
+ "record_note": "Text layer of the scanned PDFs published by the Assembleia Legislativa do Estado de Roraima, kept as published."
+}
