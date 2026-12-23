@@ -9,6 +9,9 @@
  "history": "current-only",
  "checked_on": "2026-12-13",
  "source": "https://al.rr.leg.br/",
- "coverage": "118 acts (leis complementares 1992-2001, leis ordinárias 1991-1993, leis delegadas 2003), one version each: the text as enacted, later changes not applied; partial collection",
- "record_note": "Text layer of the scanned PDFs published by the Assembleia Legislativa do Estado de Roraima, kept as published."
+ "coverage": "118 acts: 94 dated by their own heading, from 1991-01-26 to 2003-02-13; 24 undated; current text only, as the publisher gave it",
+ "record_note": "Text layer of the scanned PDFs published by the Assembleia Legislativa do Estado de Roraima, kept as published.",
+ "in_force_trailer": "In-force",
+ "history_from": "1991-01-26",
+ "record_to": "2026-12-13"
 }

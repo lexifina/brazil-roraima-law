@@ -17,9 +17,10 @@ The text is in Portuguese, exactly as the source prints it.
 
 ## Dates
 
-- The history is a snapshot: its first commit, "as collected 2026-12-13", is dated at noon UTC on that day. There is no commit per change of the law.
-- The date of each act is in its file, in the front matter key `date`.
-- The commit date is the day the collection was closed, not a date of any act.
+- Each act is one commit, in date order, dated (noon, local time) by the date its own heading gives; the `In-force` and `Enacted` trailers hold that day.
+- 24 acts whose heading gives no readable day are in one commit with no In-force date (`Text-as-of: 2026-12-13`, the day the collection was closed).
+- The text is the current one as the publisher gave it on 2026-12-13, not the text as enacted on that day.
+- Rebuilt on 2026-12-23 from the single commit "as collected 2026-12-13"; the earlier history is kept at `refs/backup/main-pre-rebuild-20261223`.
 
 ## Files
 
